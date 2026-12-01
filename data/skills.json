@@ -78,5 +78,17 @@
   {
     "name": "Google Cloud Platform",
     "image": "./images/icons/gcp.png"
+  },
+  {
+    "name": "Go",
+    "image": "./images/icons/go.png"
+  },
+  {
+    "name": "CI/CD",
+    "image": "./images/icons/gitlab-cicd.png"
+  },
+  {
+    "name": "Angular",
+    "image": "./images/icons/angular.svg"
   }
 ]

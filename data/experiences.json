@@ -6,6 +6,7 @@
     "location": "Netherlands",
     "periodStart": "09/2022",
     "periodEnd": "Present",
+    "jobType": "Remote",
     "stacks": [
       "Node.js",
       "TypeScript",
@@ -34,12 +35,39 @@
     ]
   },
   {
+    "id": 5,
+    "title": "Senior Front-End Engineer (Freelance)",
+    "company": "AEM Enersol",
+    "location": "Kuala Lumpur",
+    "periodStart": "2025",
+    "periodEnd": "Present",
+    "jobType": "Remote",
+    "stacks": [
+      "Angular",
+      "TypeScript",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Tailwind",
+      "RESTful API",
+      "Git",
+      "CI/CD"
+    ],
+    "duties": [
+      "Develop and maintain front-end architecture for PETRONAS MPM Digital Intelligence Centre",
+      "Build responsive, data-driven user interfaces for analytics, automated reporting, and collaborative workflows",
+      "Integrate front-end modules with back-end RESTful APIs and AI-powered services",
+      "Collaborate with cross-functional teams to deliver scalable, secure, and high-performance web features"
+    ]
+  },
+  {
     "id": 2,
     "title": "Full-Stack Engineer",
     "company": "PT. Abinitio Inovasi Teknologi",
     "location": "Jakarta",
     "periodStart": "08/2021",
     "periodEnd": "01/2022",
+    "jobType": "Remote",
     "stacks": [
       "PHP",
       "Laravel",
@@ -74,6 +102,7 @@
     "location": "Aceh",
     "periodStart": "06/2019",
     "periodEnd": "12/2021",
+    "jobType": "Hybrid",
     "stacks": [
       "Node.js",
       "PHP",
@@ -111,6 +140,7 @@
     "location": "Banda Aceh, Indonesia",
     "periodStart": "05/2015",
     "periodEnd": "06/2019",
+    "jobType": "Onsite",
     "stacks": [
       "PHP",
       "Codeigniter",
@@ -140,6 +170,7 @@
     "location": "Banda Aceh, Indonesia",
     "periodStart": "03/2012",
     "periodEnd": "06/2014",
+    "jobType": "Onsite",
     "stacks": [
       "PHP",
       "Codeigniter",

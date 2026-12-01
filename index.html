@@ -331,64 +331,141 @@
     };
 
     const Projects = () => {
+      const PAGE_SIZE = 5;
       const [projects, setProjects] = React.useState([]);
-      const [num, setNum] = React.useState(1);
+      const [visibleCount, setVisibleCount] = React.useState(PAGE_SIZE);
+      const [isLoadingMore, setIsLoadingMore] = React.useState(false);
+      const loaderRef = React.useRef(null);
 
-      fetch("./data/projects.json")
-        .then((response) => response.json())
-        .then((data) => {
-          setProjects(data);
-        });
+      React.useEffect(() => {
+        fetch("./data/projects.json")
+          .then((response) => response.json())
+          .then((data) => {
+            setProjects(data);
+          });
+      }, []);
+
+      const hasMore = visibleCount < projects.length;
+
+      React.useEffect(() => {
+        if (!isLoadingMore) return;
+
+        const timerId = setTimeout(() => {
+          setVisibleCount((prev) =>
+            Math.min(prev + PAGE_SIZE, projects.length)
+          );
+          setIsLoadingMore(false);
+        }, 250);
+
+        return () => clearTimeout(timerId);
+      }, [isLoadingMore, projects.length]);
+
+      React.useEffect(() => {
+        if (!hasMore) return;
+
+        const target = loaderRef.current;
+        if (!target) return;
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            if (entries[0].isIntersecting) {
+              setIsLoadingMore(true);
+            }
+          },
+          { rootMargin: "150px" }
+        );
+
+        observer.observe(target);
+
+        return () => observer.disconnect();
+      }, [hasMore, visibleCount]);
+
+      const visibleProjects = projects.slice(0, visibleCount);
 
       return (
-        <>
-          <section className="mt-10 mb-10">
-            <h1 className="text-4xl text-secondary font-bold text-center">
-              Projects
-            </h1>
-            <div className="mt-5">
-              {projects.map((p, i) => {
-                return (
-                  <div
-                    key={Math.random()}
-                    className="gap-2 flex justify-center items-center mb-2"
-                  >
-                    <div className="flex-none w-24 rounded-full p-2 bg-gray-100 text-secondary text-center">
-                      {i + 1}
-                    </div>
-
-                    <div className="flex-1 p-2 border-2 border-gray-100 rounded-lg">
-                      <div class="flex justify-between mb-2">
-                        <div class="font-bold">{p.title}</div>
-                        <div class="text-primary">
-                          {p.client}, {" " + p.location}
-                        </div>
-                      </div>
-
-                      <div>
-                        <p className="text-secondary">{p.description}</p>
-                      </div>
-                      <div class="flex justify-between mb-2">
-                        <div></div>
-                        {p.url ? (
-                          <a
-                            href={p.url}
-                            target="_blank"
-                            className="bg-primary mt-3 px-3 py-2 rounded-lg text-white text-xs hover:opacity-80"
-                          >
-                            Visit
-                          </a>
-                        ) : (
-                          ""
-                        )}
-                      </div>
-                    </div>
+        <section className="mt-10 mb-10 px-4 sm:px-6">
+          <h1 className="text-3xl md:text-4xl text-secondary font-bold text-center">
+            Projects
+          </h1>
+          <div className="mt-5 flex flex-col" style={{ gap: "0.75rem" }}>
+            {visibleProjects.map((p, i) => {
+              return (
+                <div
+                  key={p.id || i}
+                  className="flex items-start sm:items-center"
+                  style={{ gap: "0.75rem" }}
+                >
+                  <div className="flex-none w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gray-100 text-secondary font-medium flex items-center justify-center">
+                    {i + 1}
                   </div>
-                );
-              })}
+
+                  <div className="flex-1 p-3 sm:p-4 border border-gray-200 rounded-lg bg-white shadow-sm">
+                    <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1 mb-2">
+                      <div className="font-bold text-gray-900">{p.title}</div>
+                      <div className="text-primary text-sm">
+                        {p.client}, {" " + p.location}
+                      </div>
+                    </div>
+
+                    <div>
+                      <p className="text-secondary text-sm">{p.description}</p>
+                    </div>
+                    {p.url ? (
+                      <div className="flex justify-end mt-3">
+                        <a
+                          href={p.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="bg-primary px-3 py-1.5 rounded-lg text-white text-xs hover:opacity-80"
+                        >
+                          Visit
+                        </a>
+                      </div>
+                    ) : null}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+          {hasMore && (
+            <div
+              ref={loaderRef}
+              className="mt-6 py-4 flex items-center justify-center text-sm text-secondary"
+              style={{ gap: "0.5rem" }}
+            >
+              {isLoadingMore ? (
+                <>
+                  <svg
+                    className="animate-spin"
+                    style={{ width: "16px", height: "16px", color: "#0892a8" }}
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <circle
+                      style={{ opacity: 0.25 }}
+                      cx="12"
+                      cy="12"
+                      r="10"
+                      stroke="currentColor"
+                      strokeWidth="4"
+                    ></circle>
+                    <path
+                      style={{ opacity: 0.75 }}
+                      fill="currentColor"
+                      d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"
+                    ></path>
+                  </svg>
+                  <span>Loading more projects...</span>
+                </>
+              ) : (
+                <span>Scroll to load more ({visibleCount} of {projects.length})</span>
+              )}
             </div>
-          </section>
-        </>
+          )}
+        </section>
       );
     };
 

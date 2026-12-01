@@ -1,5 +1,14 @@
 [
   {
+    "title": "MPM Digital Intelligence Centre",
+    "thumbnail": "",
+    "description": "MPM Digital Intelligence Centre is an integrated, AI-powered digital command centre platform for PETRONAS that streamlines operations through centralized data management, automated reporting, collaborative workflows, and data-driven insights. Contributed as a Senior Front-End Engineer.",
+    "client": "PETRONAS",
+    "year": 2025,
+    "location": "Malaysia",
+    "url": "https://mdicstag.petronas.com/"
+  },
+  {
     "title": "99 Froggs Community of Experts",
     "thumbnail": "",
     "description": "99 Froggs is a platform to manage organizations, members, projects, and events. Developed using some stacks such as Vue.js, Nuxt.Js, HTML, CSS, Tailwind, Nest.Js, MySQL, Docker, etc.",
@@ -144,9 +153,9 @@
     "url": "https://hoaxdb.acehprov.go.id"
   },
   {
-    "title": "Digital Library",
+    "title": "FEB Digital Library System",
     "thumbnail": "",
-    "description": "A digital library to manage all collections, library circulation and reporting in university. Developed using PHP, MySQL, Bootstrap, etc",
+    "description": "FEB Digital Library is a platform for managing and accessing digital collections of books, journals, and other resources for the Faculty of Economics and Business, Syiah Kuala University. It was built using PHP, MySQL, HTML, CSS, Bootstrap, and other technologies.",
     "client": "Syiah Kuala University",
     "year": 2013,
     "location": "Banda Aceh, Indonesia",
@@ -197,7 +206,6 @@
     "location": "Banda Aceh, Indonesia",
     "url": "https://etd.usk.ac.id/"
   },
-
   {
     "title": "USK Integrated Library System (UILIS)",
     "thumbnail": "",

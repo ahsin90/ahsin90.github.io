@@ -188,6 +188,34 @@
       );
     };
 
+    const formatDuration = (periodStart, periodEnd) => {
+      const parseDate = (val, isEnd) => {
+        if (!val || val === "Present") {
+          const now = new Date();
+          return { year: now.getFullYear(), month: now.getMonth() + 1 };
+        }
+        const parts = String(val).split("/");
+        if (parts.length === 2) {
+          return { year: parseInt(parts[1], 10), month: parseInt(parts[0], 10) };
+        }
+        return { year: parseInt(parts[0], 10), month: isEnd ? 12 : 1 };
+      };
+
+      const start = parseDate(periodStart, false);
+      const end = parseDate(periodEnd, true);
+      const totalMonths = Math.max(
+        1,
+        (end.year - start.year) * 12 + (end.month - start.month) + 1
+      );
+      const years = Math.floor(totalMonths / 12);
+      const months = totalMonths % 12;
+
+      const parts = [];
+      if (years > 0) parts.push(`${years} ${years === 1 ? "year" : "years"}`);
+      if (months > 0) parts.push(`${months} ${months === 1 ? "mo" : "mos"}`);
+      return parts.join(" ");
+    };
+
     const Experiences = () => {
       const [experiences, setExperiences] = React.useState([]);
 
@@ -263,6 +291,9 @@
                         />
                       </svg>
                       {ex.periodStart} &mdash; {ex.periodEnd}
+                      <span style={{ opacity: 0.75 }}>
+                        &bull; {formatDuration(ex.periodStart, ex.periodEnd)}
+                      </span>
                     </span>
                   </div>
 

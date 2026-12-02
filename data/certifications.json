@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Preparing for Google Cloud Certification: Cloud DevOps Engineer",
+    "type": "Specialization",
+    "issuer": "Google Cloud",
+    "platform": "Coursera",
+    "date": "05/2026",
+    "image": "./images/skills/googlecloud.svg",
+    "url": "https://www.coursera.org/account/accomplishments/specialization/YP9ESHJDRB47",
+    "courses": [
+      "Google Cloud Fundamentals: Core Infrastructure",
+      "Developing a Google SRE Culture",
+      "Google Cloud Architecture: Design Principles",
+      "Logging and Monitoring in Google Cloud",
+      "Getting Started with Google Kubernetes Engine"
+    ]
+  }
+]

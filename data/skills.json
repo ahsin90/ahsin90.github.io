@@ -1,94 +1,47 @@
 [
   {
-    "name": "Javascript",
-    "image": "./images/icons/js.png"
+    "category": "Languages",
+    "items": [
+      { "name": "TypeScript", "image": "./images/skills/typescript.svg" },
+      { "name": "JavaScript", "image": "./images/skills/javascript.svg" },
+      { "name": "Go", "image": "./images/skills/go.svg" },
+      { "name": "PHP", "image": "./images/skills/php.svg" }
+    ]
   },
   {
-    "name": "Node.js",
-    "image": "./images/icons/nodejs.png"
+    "category": "Front-End",
+    "items": [
+      { "name": "Vue.js", "image": "./images/skills/vuedotjs.svg" },
+      { "name": "Nuxt.js", "image": "./images/skills/nuxt.svg" },
+      { "name": "Angular", "image": "./images/skills/angular.svg" },
+      { "name": "React.js", "image": "./images/skills/react.svg" },
+      { "name": "Next.js", "image": "./images/skills/nextdotjs.svg" },
+      { "name": "Tailwind CSS", "image": "./images/skills/tailwindcss.svg" },
+      { "name": "Bootstrap", "image": "./images/skills/bootstrap.svg" },
+      { "name": "jQuery", "image": "./images/skills/jquery.svg" }
+    ]
   },
   {
-    "name": "TypeScript",
-    "image": "./images/icons/typescript.png"
+    "category": "Back-End",
+    "items": [
+      { "name": "Node.js", "image": "./images/skills/nodedotjs.svg" },
+      { "name": "Nest.js", "image": "./images/skills/nestjs.svg" },
+      { "name": "Express.js", "image": "./images/skills/express.svg" },
+      { "name": "Laravel", "image": "./images/skills/laravel.svg" },
+      { "name": "MySQL", "image": "./images/skills/mysql.svg" },
+      { "name": "MongoDB", "image": "./images/skills/mongodb.svg" },
+      { "name": "Redis", "image": "./images/skills/redis.svg" }
+    ]
   },
   {
-    "name": "PHP",
-    "image": "./images/icons/php.png"
-  },
-  {
-    "name": "Express.js",
-    "image": "./images/icons/expressjs.png"
-  },
-  {
-    "name": "React.js",
-    "image": "./images/icons/reactjs.png"
-  },
-  {
-    "name": "Next.js",
-    "image": "./images/icons/nextjs.png"
-  },
-  {
-    "name": "Nuxt.js",
-    "image": "./images/icons/nuxtjs.png"
-  },
-  {
-    "name": "JQuery",
-    "image": "./images/icons/jquery.png"
-  },
-  {
-    "name": "Bootstrap",
-    "image": "./images/icons/bootstrap.png"
-  },
-  {
-    "name": "Tailwind",
-    "image": "./images/icons/tailwind.png"
-  },
-  {
-    "name": "Laravel",
-    "image": "./images/icons/laravel.png"
-  },
-  {
-    "name": "MySQL",
-    "image": "./images/icons/mysql.png"
-  },
-  {
-    "name": "Mongodb",
-    "image": "./images/icons/mongodb.png"
-  },
-  {
-    "name": "Redis",
-    "image": "./images/icons/redis.png"
-  },
-  {
-    "name": "Docker",
-    "image": "./images/icons/docker.png"
-  },
-  {
-    "name": "Nginx",
-    "image": "./images/icons/nginx.png"
-  },
-  {
-    "name": "Linux",
-    "image": "./images/icons/linux.png"
-  },
-  {
-    "name": "Git",
-    "image": "./images/icons/git.png"
-  },
-  {
-    "name": "Google Cloud Platform",
-    "image": "./images/icons/gcp.png"
-  },
-  {
-    "name": "Go",
-    "image": "./images/icons/go.png"
-  },
-  {
-    "name": "CI/CD",
-    "image": "./images/icons/gitlab-cicd.png"
-  },
-  {
-    "name": "Angular",
-    "image": "./images/icons/angular.svg"
+    "category": "DevOps & Cloud",
+    "items": [
+      { "name": "Docker", "image": "./images/skills/docker.svg" },
+      { "name": "Google Cloud Platform", "image": "./images/skills/googlecloud.svg" },
+      { "name": "GitLab CI/CD", "image": "./images/skills/gitlab.svg" },
+      { "name": "Linux", "image": "./images/skills/linux.svg" },
+      { "name": "Nginx", "image": "./images/skills/nginx.svg" },
+      { "name": "Git", "image": "./images/skills/git.svg" }
+    ]
   }
 ]

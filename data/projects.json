@@ -6,16 +6,18 @@
     "client": "PETRONAS",
     "year": 2025,
     "location": "Malaysia",
-    "url": "https://mdicstag.petronas.com/"
+    "url": "https://mdicstag.petronas.com/",
+    "featured": true
   },
   {
     "title": "99 Froggs Community of Experts",
     "thumbnail": "",
-    "description": "99 Froggs is a platform to manage organizations, members, projects, and events. Developed using some stacks such as Vue.js, Nuxt.Js, HTML, CSS, Tailwind, Nest.Js, MySQL, Docker, etc.",
+    "description": "99 Froggs is a platform to manage organizations, members, projects, and events. Built with Vue.js, Nuxt.js, Tailwind, Nest.js, MySQL and Docker.",
     "client": "99 Froggs",
     "year": 2024,
     "location": "Netherlands",
-    "url": "https://app.99froggs.com/"
+    "url": "https://app.99froggs.com/",
+    "featured": true
   },
   {
     "title": "Just2bfit Manager System",
@@ -24,7 +26,8 @@
     "client": "Just2bfit",
     "year": 2023,
     "location": "Netherlands",
-    "url": "https://manager.j2b.fit"
+    "url": "https://manager.j2b.fit",
+    "featured": false
   },
   {
     "title": "Just2bfit Content Management System",
@@ -33,43 +36,48 @@
     "client": "Just2bfit",
     "year": 2023,
     "location": "Netherlands",
-    "url": "https://cms.j2b.fit"
+    "url": "https://cms.j2b.fit",
+    "featured": false
   },
   {
     "title": "Just2bfit BYV",
     "thumbnail": "",
-    "description": "Just2bfit BYV are web and mobile platforms designed to distribute content to members worldwide, tailored by region and language.",
+    "description": "Just2bfit BYV, part of dsm-firmenich, is a web and mobile platform that distributes content to members worldwide, tailored by region and language.",
     "client": "Just2bfit",
     "year": 2023,
     "location": "Netherlands",
-    "url": "https://just2bfit-byv.com/"
+    "url": "https://just2bfit-byv.com/",
+    "featured": true
   },
   {
     "title": "Working Time Registration",
     "thumbnail": "",
-    "description": "Working Time Registration is an application that aims to manage employee working hours at the hemlock company in the Netherlands. The features of this application consist of recording working hours, leave, recapitulation, etc.",
+    "description": "Working Time Registration is an application that aims to manage employee working hours at Hemlock Group in the Netherlands. The features of this application consist of recording working hours, leave, recapitulation, etc.",
     "client": "Hemlock Group B.V.",
     "year": 2023,
     "location": "Netherlands",
-    "url": "https://www.hemlock.nl/en/"
+    "url": "https://www.hemlock.nl/en/",
+    "featured": false
   },
   {
     "title": "Production Import",
     "thumbnail": "",
-    "description": "The internal application to processes, calculates, and manages production data. It is developed using technologies such as Node.js, Express.js, MySQL, Vue.js, Nuxt.js, and others.",
+    "description": "An internal application that processes, calculates and manages production data. It is developed using technologies such as Node.js, Express.js, MySQL, Vue.js, Nuxt.js, and others.",
     "client": "Hemlock Group B.V.",
     "year": 2023,
     "location": "Netherlands",
-    "url": ""
+    "url": "",
+    "featured": false
   },
   {
     "title": "Just2bfit Data Warehouse",
     "thumbnail": "",
-    "description": "Just2bfit Data Warehouse is a back-end service to store and provide the data that is displayed on the dashboard. Developed using serverless computing frameworks by Google Cloud Functions.",
+    "description": "Just2bfit Data Warehouse is a back-end service to store and provide the data that is displayed on the dashboard. Built on Google Cloud Functions (serverless).",
     "client": "Just2bfit",
     "year": 2023,
     "location": "Netherlands",
-    "url": ""
+    "url": "",
+    "featured": false
   },
   {
     "title": "Just2bfit Cache Manager",
@@ -78,70 +86,38 @@
     "client": "Just2bfit",
     "year": 2023,
     "location": "Netherlands",
-    "url": ""
+    "url": "",
+    "featured": false
   },
   {
-    "title": "Kwify",
+    "title": "Kiwify",
     "thumbnail": "",
     "description": "Kiwify is a platform for selling online courses, allowing anyone to register to sell or purchase courses. In this project, I was responsible for developing several backend parts using Node.js, MySQL, and other technologies.",
-    "client": "Kwify",
+    "client": "Kiwify",
     "year": 2023,
     "location": "Santa Catarina, Brazil",
-    "url": "https://kiwify.com.br/"
+    "url": "https://kiwify.com.br/",
+    "featured": false
   },
   {
     "title": "Satu Data",
     "thumbnail": "",
-    "description": "Satu Data is a platform by the Aceh Provincial Government for managing data from all regencies and departments before it is published to Open Data. This is dynamic application allows administrators to create forms dynamically. Satu data also integrated with several services, such as CKAN Open Data and Singgle Sign On, On this project i have been worked independently and deliver high-quality work. It was developed using Javascript, Node.js, React.js, Next.js, HTML, CSS, MySQL, Redis, Docker, and other technologies.",
+    "description": "Satu Data is a platform by the Aceh Provincial Government for managing data from all regencies and departments before it is published to Open Data. The application lets administrators to create forms dynamically. Satu data also integrated with several services, such as CKAN Open Data and Single Sign-On. I built this project independently, end to end. It was developed using JavaScript, Node.js, React.js, Next.js, HTML, CSS, MySQL, Redis, Docker, and other technologies.",
     "client": "Aceh Provincial Government",
     "year": 2023,
     "location": "Banda Aceh, Indonesia",
-    "url": "https://satudata.acehprov.go.id"
+    "url": "https://satudata.acehprov.go.id",
+    "featured": true
   },
   {
-    "title": "HABA",
+    "title": "LKH Dai (Cleric Daily Reporting)",
     "thumbnail": "",
-    "description": "The government application serves as a hub for information on government affairs, tourism, health, natural disasters, security, and transportation.",
+    "description": "A mobile application that lets clerics submit daily activity reports. Government department administrators then verify these reports and generate a summary.",
     "client": "Aceh Provincial Government",
-    "year": 2019,
+    "year": 2022,
     "location": "Banda Aceh, Indonesia",
-    "url": "https://haba.acehprov.go.id"
-  },
-  {
-    "title": "PPID",
-    "thumbnail": "",
-    "description": "The Information and Documentation Management Officer (PPID) is an officer responsible for the storage, documentation, and/or service of information in public bodies.",
-    "client": "Aceh Provincial Government",
-    "year": 2018,
-    "location": "Banda Aceh, Indonesia",
-    "url": "https://ppid.acehprov.go.id"
-  },
-  {
-    "title": "PPID Multiple Sites",
-    "thumbnail": "",
-    "description": "A part of The Information and Documentation Management Officer (PPID) to manage multiple websites and domains for 23 different regencies, with each regency having its own unique domain and customized UI/UX.",
-    "client": "Aceh Provincial Government",
-    "year": 2019,
-    "location": "Banda Aceh, Indonesia",
-    "url": "https://ppid.acehprov.go.id"
-  },
-  {
-    "title": "PPID Integrated with Esign BSrE BSSN",
-    "thumbnail": "",
-    "description": "Integrating the PPID system with the national Esign BSrE BSSN system, where every documents published by PPID can be digitally signed. This integration was carried out using a RESTful API.",
-    "client": "Aceh Provincial Government",
-    "year": 2019,
-    "location": "Banda Aceh, Indonesia",
-    "url": "https://ppid.acehprov.go.id"
-  },
-  {
-    "title": "DALAE",
-    "thumbnail": "",
-    "description": "A system designed to aggregate news and articles from government websites in Aceh and will be utilized to generate reports and graphs based on the collected data.",
-    "client": "Aceh Provincial Government",
-    "year": 2020,
-    "location": "Banda Aceh, Indonesia",
-    "url": "https://dalae.acehprov.go.id"
+    "url": "",
+    "featured": false
   },
   {
     "title": "HOAX DB",
@@ -150,61 +126,128 @@
     "client": "Aceh Provincial Government",
     "year": 2021,
     "location": "Banda Aceh, Indonesia",
-    "url": "https://hoaxdb.acehprov.go.id"
+    "url": "https://hoaxdb.acehprov.go.id",
+    "featured": false
   },
   {
-    "title": "FEB Digital Library System",
-    "thumbnail": "",
-    "description": "FEB Digital Library is a platform for managing and accessing digital collections of books, journals, and other resources for the Faculty of Economics and Business, Syiah Kuala University. It was built using PHP, MySQL, HTML, CSS, Bootstrap, and other technologies.",
-    "client": "Syiah Kuala University",
-    "year": 2013,
-    "location": "Banda Aceh, Indonesia",
-    "url": "https://pustaka.feb.usk.ac.id/"
-  },
-  {
-    "title": "Academic Information System",
-    "thumbnail": "",
-    "description": "The application is designed to manage the entire study process from beginning to end.",
-    "client": "Art and Culture Institute",
-    "year": 2013,
-    "location": "Banda Aceh, Indonesia",
-    "url": "http://siakad.isbiaceh.ac.id/"
-  },
-  {
-    "title": "The Vaccination Registration Information System ",
+    "title": "The Vaccination Registration Information System",
     "thumbnail": "",
     "description": "The vaccination registration information system was designed to simplify the process for citizens in Aceh province to register for Covid-19 vaccinations. Used by tens of thousands during the pandemic, it offers features for both public users and administrators, including registration, printing registration numbers, a statistics dashboard, quota management, user management, etc.",
     "client": "Aceh Provincial Government",
     "year": 2021,
     "location": "Banda Aceh, Indonesia",
-    "url": "https://regvaksin.acehprov.go.id"
+    "url": "https://regvaksin.acehprov.go.id",
+    "featured": false
   },
   {
-    "title": "LKH Dai (Cleric Daily Reporting)",
+    "title": "DALAE",
     "thumbnail": "",
-    "description": "The application used by clerics to submit daily activity reports allows them to do so via a mobile app. Government department administrators then verify these reports and generate a summary.",
+    "description": "A system designed to aggregate news and articles from government websites in Aceh and used to generate reports and graphs based on the collected data.",
     "client": "Aceh Provincial Government",
-    "year": 2022,
+    "year": 2020,
     "location": "Banda Aceh, Indonesia",
-    "url": "https://lkhdai.acehprov.go.id"
+    "url": "http://dalae.acehprov.go.id/",
+    "featured": false
   },
   {
     "title": "SIMTANAH (Geographic Information System)",
     "thumbnail": "",
     "description": "An application for collecting and managing spatial data in the Aceh province area, used by the land department of the Aceh government. It is built using technologies such as Node.js, Express.js, React.js, Leaflet, MongoDB, and others.",
     "client": "Aceh Provincial Government",
-    "year": 2020,
+    "year": 2018,
     "location": "Banda Aceh, Indonesia",
-    "url": "https://simtanah.acehprov.go.id"
+    "url": "",
+    "featured": false
+  },
+  {
+    "title": "HABA",
+    "thumbnail": "",
+    "description": "The government application serves as a hub for information on government affairs, tourism, health, natural disasters, security, and transportation.",
+    "client": "Aceh Provincial Government",
+    "year": 2019,
+    "location": "Banda Aceh, Indonesia",
+    "url": "https://haba.acehprov.go.id",
+    "featured": false
+  },
+  {
+    "title": "PPID Multiple Sites",
+    "thumbnail": "",
+    "description": "A part of The Information and Documentation Management Officer (PPID) to manage multiple websites and domains for 23 different regencies, with each regency having its own unique domain and customized UI/UX.",
+    "client": "Aceh Provincial Government",
+    "year": 2019,
+    "location": "Banda Aceh, Indonesia",
+    "url": "https://ppid.acehprov.go.id",
+    "featured": false
+  },
+  {
+    "title": "PPID Integrated with Esign BSrE BSSN",
+    "thumbnail": "",
+    "description": "Integrating the PPID system with the national Esign BSrE BSSN system, where every document published by PPID can be digitally signed. This integration was carried out using a RESTful API.",
+    "client": "Aceh Provincial Government",
+    "year": 2019,
+    "location": "Banda Aceh, Indonesia",
+    "url": "https://ppid.acehprov.go.id",
+    "featured": false
+  },
+  {
+    "title": "PPID",
+    "thumbnail": "",
+    "description": "The Information and Documentation Management Officer (PPID) is an officer responsible for the storage, documentation, and/or service of information in public bodies.",
+    "client": "Aceh Provincial Government",
+    "year": 2018,
+    "location": "Banda Aceh, Indonesia",
+    "url": "https://ppid.acehprov.go.id",
+    "featured": false
+  },
+  {
+    "title": "FEB Digital Library System",
+    "thumbnail": "",
+    "description": "FEB Digital Library is a platform for managing and accessing digital collections of books, journals, and other resources for the Faculty of Economics and Business, Syiah Kuala University. It was built using PHP, MySQL, HTML, CSS, Bootstrap, and other technologies.",
+    "client": "Syiah Kuala University",
+    "year": 2023,
+    "location": "Banda Aceh, Indonesia",
+    "url": "https://pustaka.feb.usk.ac.id/",
+    "featured": false
+  },
+  {
+    "title": "Academic Information System",
+    "thumbnail": "",
+    "description": "The application is designed to manage the entire study process from beginning to end.",
+    "client": "Art and Culture Institute",
+    "year": 2023,
+    "location": "Banda Aceh, Indonesia",
+    "url": "",
+    "featured": false
   },
   {
     "title": "Electronic Theses and Dissertation",
     "thumbnail": "",
-    "description": "A hight performance application designed to manage digital files of theses and dissertations, utilized by tens of thousands of students, lecturers, and researchers. Students are required to upload their theses or dissertations after their final exams.",
+    "description": "A high-performance application designed to manage digital files of theses and dissertations, utilized by tens of thousands of students, lecturers, and researchers. Students are required to upload their theses or dissertations after their final exams.",
     "client": "Syiah Kuala University",
     "year": 2013,
     "location": "Banda Aceh, Indonesia",
-    "url": "https://etd.usk.ac.id/"
+    "url": "https://etd.usk.ac.id/",
+    "featured": false
+  },
+  {
+    "title": "SIP ASN",
+    "thumbnail": "",
+    "description": "A personnel information system designed to manage ASN (Aparatur Sipil Negara / Civil Servants) data and administrative processes within the Banda Aceh City Government, streamlining employee records, staffing workflows, and reporting.",
+    "client": "Banda Aceh City Government",
+    "year": 2016,
+    "location": "Banda Aceh, Indonesia",
+    "url": "",
+    "featured": false
+  },
+  {
+    "title": "TAKAH",
+    "thumbnail": "",
+    "description": "TAKAH (Tata Naskah) is a digital document archiving system designed to manage, index, and store official ASN (Aparatur Sipil Negara / Civil Servants) personnel documents and records for the Banda Aceh City Government, enabling secure storage and fast document retrieval.",
+    "client": "Banda Aceh City Government",
+    "year": 2015,
+    "location": "Banda Aceh, Indonesia",
+    "url": "",
+    "featured": false
   },
   {
     "title": "USK Integrated Library System (UILIS)",
@@ -213,24 +256,27 @@
     "client": "Syiah Kuala University",
     "year": 2012,
     "location": "Aceh, Indonesia",
-    "url": "https://uilis.usk.ac.id/"
+    "url": "https://uilis.usk.ac.id/",
+    "featured": false
   },
   {
     "title": "USK Union Catalogue",
     "thumbnail": "",
-    "description": "The aim is to make it easier to search catalogs in each library at Syiah Kuala University.",
+    "description": "Makes it easier to search the catalogs in each library at Syiah Kuala University.",
     "client": "Syiah Kuala University",
     "year": 2012,
     "location": "Aceh, Indonesia",
-    "url": "https://uilis.usk.ac.id/uuc/"
+    "url": "https://uilis.usk.ac.id/uuc/",
+    "featured": false
   },
   {
     "title": "Open Educational Resources",
     "thumbnail": "",
-    "description": "OER, or Open Educational Resources, aims to simplify the process for students, lecturers, and other academics to find the open resources they need. Librarians actively collecting these open resources and store them in the OER collection.",
+    "description": "OER, or Open Educational Resources, aims to make it easier for students, lecturers, and other academics to find the open resources they need. Librarians actively collect these open resources and store them in the OER collection.",
     "client": "Syiah Kuala University",
     "year": 2012,
     "location": "Aceh, Indonesia",
-    "url": "https://uilis.usk.ac.id/oer/"
+    "url": "https://uilis.usk.ac.id/oer/",
+    "featured": false
   }
 ]

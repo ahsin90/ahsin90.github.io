@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+
+.header-shape {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 800px;
+  margin-top: -100px;
+  background: rgba(142, 130, 132, 0.1);
+  clip-path: ellipse(500px 500px at 90% 0%);
+  z-index: -1;
+  pointer-events: none;
+}

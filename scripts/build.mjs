@@ -238,7 +238,7 @@ const projectCard = (p) => `
                 : ""
             }
           </div>
-          <p class="mt-3 line-clamp-3 text-sm leading-relaxed text-ink-muted" data-clamp>${esc(p.description)}</p>
+              <p class="mt-3 line-clamp-3 text-sm leading-relaxed text-ink-muted" data-clamp>${esc(p.description)}</p>
           <button type="button" class="mt-1 hidden self-start text-xs font-medium text-primary-dark hover:underline" aria-expanded="false">Read more</button>
         </article>`;
 

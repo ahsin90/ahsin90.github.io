@@ -44,20 +44,27 @@
     "jobType": "Remote",
     "stacks": [
       "Angular",
+      "Micro Frontends",
       "TypeScript",
       "JavaScript",
       "HTML",
       "CSS",
       "Tailwind",
+      "Databricks",
+      "Go",
+      "Wails",
+      "React",
       "RESTful API",
       "Git",
       "CI/CD"
     ],
     "duties": [
-      "Develop and maintain front-end architecture for PETRONAS MPM Digital Intelligence Centre",
+      "Develop and maintain the micro front-end architecture for PETRONAS MPM Digital Intelligence Centre",
       "Build responsive, data-driven user interfaces for analytics, automated reporting, and collaborative workflows",
       "Integrate front-end modules with back-end RESTful APIs and AI-powered services",
-      "Collaborate with cross-functional teams to deliver scalable, secure, and high-performance web features"
+      "Researched how to set up and embed Databricks dashboards, then wrote the integration guide and rolled it out as the approach the team followed",
+      "Built an internal timesheet and invoicing desktop app on my own initiative, with Git-commit import and AI-assisted task descriptions, now used by a small team",
+      "Collaborate with cross-functional teams, including the AWS team in Singapore, to deliver scalable, secure, and high-performance web features"
     ]
   },
   {

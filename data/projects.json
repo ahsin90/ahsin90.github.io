@@ -2,11 +2,31 @@
   {
     "title": "MPM Digital Intelligence Centre",
     "thumbnail": "",
-    "description": "MPM Digital Intelligence Centre is an integrated, AI-powered digital command centre platform for PETRONAS that streamlines operations through centralized data management, automated reporting, collaborative workflows, and data-driven insights. Contributed as a Senior Front-End Engineer.",
+    "description": "MPM Digital Intelligence Centre is an integrated, AI-powered digital command centre platform for PETRONAS that streamlines operations through centralized data management, automated reporting, collaborative workflows, and data-driven insights. Contributed as a Senior Front-End Engineer on its micro front-end architecture, working alongside the AWS team in Singapore. I also researched how to set up and embed Databricks dashboards in the platform, then wrote the integration guide the team followed.",
     "client": "PETRONAS",
     "year": 2025,
     "location": "Malaysia",
     "url": "https://mdicstag.petronas.com/",
+    "featured": true
+  },
+  {
+    "title": "AI Automation Virtual Office",
+    "thumbnail": "",
+    "description": "An autonomous AI virtual office where AI employees, organised into divisions and assigned to projects, run a content pipeline: planning, prompt writing, captioning, review and content creation, with a mandatory human-approval step before scheduled publishing to connected social media accounts. Includes a live 3D office floor and integrates with the AI Content Engine for video production. Built with Go, Chi, MySQL, Redis and Asynq on the back end, and Nuxt 3, Vue 3, Pinia, Tailwind and Three.js on the front end.",
+    "client": "Personal Project",
+    "year": 2026,
+    "location": "Banda Aceh, Indonesia",
+    "url": "https://vo.learninpixel.com/",
+    "featured": true
+  },
+  {
+    "title": "AI Content Engine",
+    "thumbnail": "",
+    "description": "An asynchronous, API-only engine that turns a content brief into a finished short video: AI script and storyboard writing, voice narration, motion graphics, and 3D rendering. A Blender-based 3D pipeline produces explainer scenes such as anatomy, protein structures and devices, alongside motion graphics rendered with headless Chromium and FFmpeg. It is multi-tenant (hashed API keys, quotas, rate limiting), resumes jobs from stage checkpoints, reclaims stalled jobs through worker leases, and streams live progress over Server-Sent Events. Built with Go, Chi, MySQL, Redis, Cloudflare R2, Docker, Python and Blender.",
+    "client": "Personal Project",
+    "year": 2026,
+    "location": "Banda Aceh, Indonesia",
+    "url": "",
     "featured": true
   },
   {
@@ -18,6 +38,16 @@
     "location": "Netherlands",
     "url": "https://app.99froggs.com/",
     "featured": true
+  },
+  {
+    "title": "AEM Timesheet",
+    "thumbnail": "",
+    "description": "An internal desktop app (macOS and Windows) I built on my own initiative for AEM Enersol, now used by a small team to automate monthly timesheets and invoicing. It imports Git commits as daily task entries, uses AI to rewrite them into clear activity descriptions (switchable between Gemini, OpenAI, Groq and Claude), applies Malaysian public holidays automatically, and exports the timesheet to the company's Excel template, a work summary to PDF or Word, and a numbered invoice. Invoices are protected by the operating system's built-in authentication. Built with Go, Wails, React, TypeScript, Vite and SQLite.",
+    "client": "AEM Enersol",
+    "year": 2026,
+    "location": "Kuala Lumpur, Malaysia",
+    "url": "",
+    "featured": false
   },
   {
     "title": "Just2bfit Manager System",

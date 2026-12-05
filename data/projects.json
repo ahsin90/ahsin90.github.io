@@ -52,7 +52,7 @@
   {
     "title": "Just2bfit Manager System",
     "thumbnail": "",
-    "description": "Just2bfit Manager is an application designed to oversee Just2bfit's content, including statistical dashboards, newsletter management, organization management, and more. It was built using Node.js, Express.js, MySQL, Redis, Nuxt.js, Docker, and other technologies.",
+    "description": "Just2bfit Manager is an application designed to oversee Just2bfit's content, including statistical dashboards, newsletter management, organization management, and more. It was built using Node.js, Express.js, MySQL, Redis, Nuxt.js, Docker, and other technologies. It is one of the services in Just2bfit's microservices architecture.",
     "client": "Just2bfit",
     "year": 2023,
     "location": "Netherlands",
@@ -62,7 +62,7 @@
   {
     "title": "Just2bfit Content Management System",
     "thumbnail": "",
-    "description": "The Content Management System (CMS) is a management tool for Just2bfit's content, such as posts, pages, videos, recipes, and more. It supports multiple languages and regions, it was created using Node.js, Express.js, MySQL, Redis, Nuxt.js, and Docker.",
+    "description": "The Content Management System (CMS) is a management tool for Just2bfit's content, such as posts, pages, videos, recipes, and more. It supports multiple languages and regions, it was created using Node.js, Express.js, MySQL, Redis, Nuxt.js, and Docker. It is one of the services in Just2bfit's microservices architecture.",
     "client": "Just2bfit",
     "year": 2023,
     "location": "Netherlands",
@@ -72,7 +72,7 @@
   {
     "title": "Just2bfit BYV",
     "thumbnail": "",
-    "description": "Just2bfit BYV, part of dsm-firmenich, is a web and mobile platform that distributes content to members worldwide, tailored by region and language.",
+    "description": "Just2bfit BYV, part of dsm-firmenich, is a web and mobile platform that distributes content to members worldwide, tailored by region and language. It runs on a microservices architecture, with separate services for content management, administration, caching and regional distribution, and the data warehouse.",
     "client": "Just2bfit",
     "year": 2023,
     "location": "Netherlands",
@@ -102,7 +102,7 @@
   {
     "title": "Just2bfit Data Warehouse",
     "thumbnail": "",
-    "description": "Just2bfit Data Warehouse is a back-end service to store and provide the data that is displayed on the dashboard. Built on Google Cloud Functions (serverless).",
+    "description": "Just2bfit Data Warehouse is a back-end service to store and provide the data that is displayed on the dashboard. Built on Google Cloud Functions (serverless). It is one of the services in Just2bfit's microservices architecture.",
     "client": "Just2bfit",
     "year": 2023,
     "location": "Netherlands",
@@ -112,7 +112,7 @@
   {
     "title": "Just2bfit Cache Manager",
     "thumbnail": "",
-    "description": "Just2bfit Cache Manager is a back-end service to cache all of Just2bfit CMS data and distribute it to multiple regions worldwide.",
+    "description": "Just2bfit Cache Manager is a back-end service to cache all of Just2bfit CMS data and distribute it to multiple regions worldwide. It is one of the services in Just2bfit's microservices architecture.",
     "client": "Just2bfit",
     "year": 2023,
     "location": "Netherlands",

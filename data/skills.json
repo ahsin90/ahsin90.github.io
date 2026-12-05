@@ -15,6 +15,7 @@
       { "name": "Nuxt.js", "image": "./images/skills/nuxt.svg" },
       { "name": "Angular", "image": "./images/skills/angular.svg" },
       { "name": "React.js", "image": "./images/skills/react.svg" },
+      { "name": "Redux", "image": "./images/skills/redux.svg" },
       { "name": "Next.js", "image": "./images/skills/nextdotjs.svg" },
       { "name": "Tailwind CSS", "image": "./images/skills/tailwindcss.svg" },
       { "name": "Bootstrap", "image": "./images/skills/bootstrap.svg" },
@@ -28,6 +29,8 @@
       { "name": "Nest.js", "image": "./images/skills/nestjs.svg" },
       { "name": "Express.js", "image": "./images/skills/express.svg" },
       { "name": "Laravel", "image": "./images/skills/laravel.svg" },
+      { "name": "Prisma", "image": "./images/skills/prisma.svg" },
+      { "name": "PostgreSQL", "image": "./images/skills/postgresql.svg" },
       { "name": "MySQL", "image": "./images/skills/mysql.svg" },
       { "name": "MongoDB", "image": "./images/skills/mongodb.svg" },
       { "name": "Redis", "image": "./images/skills/redis.svg" }
@@ -38,6 +41,7 @@
     "items": [
       { "name": "Docker", "image": "./images/skills/docker.svg" },
       { "name": "Google Cloud Platform", "image": "./images/skills/googlecloud.svg" },
+      { "name": "AWS S3", "image": "./images/skills/amazons3.svg" },
       { "name": "GitLab CI/CD", "image": "./images/skills/gitlab.svg" },
       { "name": "Linux", "image": "./images/skills/linux.svg" },
       { "name": "Nginx", "image": "./images/skills/nginx.svg" },

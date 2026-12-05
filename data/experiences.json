@@ -5,9 +5,10 @@
     "company": "DXY Global",
     "location": "Netherlands",
     "periodStart": "09/2022",
-    "periodEnd": "Present",
+    "periodEnd": "12/2026",
     "jobType": "Remote",
     "stacks": [
+      "Microservices",
       "Node.js",
       "TypeScript",
       "Express.js",
@@ -26,7 +27,7 @@
       "GitLab CI/CD"
     ],
     "duties": [
-      "Develop microservice back-ends exposing RESTful APIs",
+      "Develop back-end services in a microservices architecture (Just2bfit platform for dsm-firmenich), exposing RESTful APIs",
       "Build front-end applications and integrate them with the back-end",
       "Integrate systems with third-party services",
       "Set up Linux servers and Docker infrastructure",
@@ -119,6 +120,7 @@
       "TypeScript",
       "React.js",
       "Next.js",
+      "PostgreSQL",
       "MySQL",
       "MongoDB",
       "Object Storage",

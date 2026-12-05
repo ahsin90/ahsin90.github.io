@@ -9,6 +9,7 @@ const skills = read("skills.json");
 const experiences = read("experiences.json");
 const projects = read("projects.json");
 const certifications = read("certifications.json");
+const education = read("education.json");
 
 const esc = (s = "") =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -21,6 +22,7 @@ const icon = {
   mail: `<svg class="h-4 w-4" aria-hidden="true" fill="currentColor" viewBox="0 0 20 16"><path d="m10.036 8.278 9.258-7.79A1.979 1.979 0 0 0 18 0H2A1.987 1.987 0 0 0 .641.541l9.395 7.737Z"/><path d="M11.241 9.817c-.36.275-.801.425-1.255.427-.428 0-.845-.138-1.187-.395L0 2.6V14a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V2.5l-8.759 7.317Z"/></svg>`,
   whatsapp: `<svg class="h-4 w-4" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 4a8 8 0 0 0-6.895 12.06l.569.718-.697 2.359 2.32-.648.379.243A8 8 0 1 0 12 4ZM2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10a9.96 9.96 0 0 1-5.016-1.347l-4.948 1.382 1.426-4.829-.006-.007-.033-.055A9.958 9.958 0 0 1 2 12Z" clip-rule="evenodd"/><path d="M16.735 13.492c-.038-.018-1.497-.736-1.756-.83a1.008 1.008 0 0 0-.34-.075c-.196 0-.362.098-.49.291-.146.217-.587.732-.723.886-.018.02-.042.045-.057.045-.013 0-.239-.093-.307-.123-1.564-.68-2.751-2.313-2.914-2.589-.023-.04-.024-.057-.024-.057.005-.021.058-.074.085-.101.08-.079.166-.182.249-.283l.117-.14c.121-.14.175-.25.237-.375l.033-.066a.68.68 0 0 0-.02-.64c-.034-.069-.65-1.555-.715-1.711-.158-.377-.366-.552-.655-.552-.027 0 0 0-.112.005-.137.005-.883.104-1.213.311-.35.22-.94.924-.94 2.16 0 1.112.705 2.162 1.008 2.561l.041.06c1.161 1.695 2.608 2.951 4.074 3.537 1.412.564 2.081.63 2.461.63.16 0 .288-.013.4-.024l.072-.007c.488-.043 1.56-.599 1.804-1.276.192-.534.243-1.117.115-1.329-.088-.144-.239-.216-.43-.308Z"/></svg>`,
   github: `<svg class="h-4 w-4" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.006 2a9.847 9.847 0 0 0-6.484 2.44 10.32 10.32 0 0 0-3.393 6.17 10.48 10.48 0 0 0 1.317 6.955 10.045 10.045 0 0 0 5.4 4.418c.504.095.683-.223.683-.494 0-.245-.01-1.052-.014-1.908-2.78.62-3.366-1.21-3.366-1.21a2.711 2.711 0 0 0-1.11-1.5c-.907-.637.07-.621.07-.621.317.044.62.163.885.346.266.183.487.426.647.71.135.253.318.476.538.655a2.079 2.079 0 0 0 2.37.196c.045-.52.27-1.006.635-1.37-2.219-.259-4.554-1.138-4.554-5.07a4.022 4.022 0 0 1 1.031-2.75 3.77 3.77 0 0 1 .096-2.713s.839-.275 2.749 1.05a9.26 9.26 0 0 1 5.004 0c1.906-1.325 2.74-1.05 2.74-1.05.37.858.406 1.828.101 2.713a4.017 4.017 0 0 1 1.029 2.75c0 3.939-2.339 4.805-4.564 5.058a2.471 2.471 0 0 1 .679 1.897c0 1.372-.012 2.477-.012 2.814 0 .272.18.592.687.492a10.05 10.05 0 0 0 5.388-4.421 10.473 10.473 0 0 0 1.313-6.948 10.32 10.32 0 0 0-3.39-6.165A9.847 9.847 0 0 0 12.007 2Z" clip-rule="evenodd"/></svg>`,
+  linkedin: `<svg class="h-4 w-4" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>`,
   calendar: `<svg class="h-3 w-3 shrink-0" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>`,
   chevron: `<svg class="mt-1 h-3.5 w-3.5 shrink-0 text-primary" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>`,
   external: `<svg class="h-3 w-3" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5h5v5M19 5l-9 9M17 14v5H5V7h5"/></svg>`,
@@ -30,12 +32,14 @@ const contact = {
   email: "ahsin.and@gmail.com",
   whatsapp: "https://wa.me/6285277808378",
   github: "https://github.com/ahsin90",
+  linkedin: "https://www.linkedin.com/in/muhammad-ahsin/",
 };
 
 const contactButtons = `
   <div class="flex flex-wrap gap-2">
     <a href="mailto:${contact.email}" class="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-white transition hover:bg-primary-dark">${icon.mail} Email</a>
     <a href="${contact.whatsapp}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg bg-[#1f9d55] px-4 py-2 text-sm font-medium text-white transition hover:bg-[#18804a]">${icon.whatsapp} WhatsApp</a>
+    <a href="${contact.linkedin}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg bg-[#0a66c2] px-4 py-2 text-sm font-medium text-white transition hover:bg-[#004182]">${icon.linkedin} LinkedIn</a>
     <a href="${contact.github}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-ink transition hover:border-gray-500 hover:bg-gray-50">${icon.github} GitHub</a>
   </div>`;
 
@@ -76,6 +80,10 @@ const headerHtml = `
   <div class="md:col-span-2">
     <h1 class="text-4xl font-light text-ink-soft md:text-5xl">Muhammad <span class="font-bold">Ahsin</span></h1>
     <p class="mt-2 text-lg font-semibold text-primary">Full-Stack Engineer · ${yearsOfExperience}+ years</p>
+    <a href="#contact" class="mt-3 inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-sm font-medium text-emerald-800 transition hover:bg-emerald-100">
+      <span class="relative flex h-2.5 w-2.5" aria-hidden="true"><span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span><span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500"></span></span>
+      Open to full-time remote roles
+    </a>
     <p class="mt-4 leading-relaxed text-ink-muted">
       Full-stack engineer building web applications since ${CAREER_START}. I design databases, build
       modern front-ends, implement core business logic and ship secure, scalable systems, with work
@@ -89,7 +97,7 @@ const headerHtml = `
           const role = (freelance ? "freelance " : "") + e.title.replace(/\s*\(.*\)/, "").toLowerCase();
           return `${/^[aeiou]/.test(role) ? "an" : "a"} ${esc(role)} at <strong class="text-ink">${esc(e.company)}</strong> (${esc(e.location)})`;
         })
-        .join(" and ")}.
+        .join(" and ")}, and open to a full-time remote role as a senior full-stack or front-end engineer.
     </p>
     <p class="mt-4 text-sm text-ink-muted"><span class="font-semibold text-ink">Banda Aceh, Indonesia</span> · UTC+7</p>
     <div class="mt-5">${contactButtons}</div>
@@ -295,11 +303,30 @@ const formatMonth = (val) => {
   return y ? `${MONTHS[+m - 1]} ${y}` : m;
 };
 
-const certificationsHtml = certifications.length
+const educationCards = education
+  .map(
+    (e) => `
+    <article class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm sm:p-6">
+      <div class="flex items-start gap-4">
+        <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-gray-50 text-primary ring-1 ring-gray-200">
+          <svg class="h-6 w-6" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
+        </div>
+        <div class="min-w-0 flex-1">
+          <h3 class="font-bold leading-snug text-gray-900">${esc(e.degree)}</h3>
+          <p class="mt-1 text-sm text-ink-muted"><span class="font-medium text-primary-dark">${esc(e.school)}</span> · ${esc(e.location)}</p>
+          ${e.field ? `<p class="mt-2 text-sm text-ink-muted">${esc(e.field)}</p>` : ""}
+        </div>
+      </div>
+    </article>`
+  )
+  .join("");
+
+const certificationsHtml = certifications.length || education.length
   ? `
 <section id="certifications" class="pt-20">
-  ${sectionTitle("Certifications")}
+  ${sectionTitle("Education &amp;", "Certifications")}
   <div class="mt-8 flex flex-col gap-4">
+    ${educationCards}
     ${certifications
       .map(
         (c) => `
@@ -345,7 +372,7 @@ const contactHtml = `
 </section>`;
 
 // ---------- page ----------
-const description = `Muhammad Ahsin: full-stack engineer with ${yearsOfExperience}+ years building secure, scalable web applications with TypeScript, Node.js, Vue/Nuxt, Angular and React. Based in Banda Aceh, Indonesia, working remotely.`;
+const description = `Muhammad Ahsin: full-stack engineer with ${yearsOfExperience}+ years building secure, scalable web applications with TypeScript, Node.js, Vue/Nuxt, Angular and React. Based in Banda Aceh, Indonesia (UTC+7) and open to full-time remote roles.`;
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -354,7 +381,8 @@ const jsonLd = {
   jobTitle: "Full-Stack Engineer",
   url: SITE_URL,
   image: `${SITE_URL}/images/og-photo.png`,
-  sameAs: [contact.github],
+  sameAs: [contact.linkedin, contact.github],
+  alumniOf: education.map((e) => ({ "@type": "CollegeOrUniversity", name: e.school })),
   address: { "@type": "PostalAddress", addressLocality: "Banda Aceh", addressCountry: "ID" },
   worksFor: currentRoles.map((e) => ({ "@type": "Organization", name: e.company })),
   knowsAbout: skills.flatMap((g) => g.items.map((i) => i.name)),

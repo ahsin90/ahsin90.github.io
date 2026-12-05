@@ -92,7 +92,7 @@ const headerHtml = `
       Full-stack engineer building web applications since ${CAREER_START}. I design databases, build
       modern front-ends, implement core business logic and ship secure, scalable systems, with work
       spanning government, enterprise, nonprofit and education, from national e-signature integrations
-      to a COVID-19 vaccine registration platform used by tens of thousands of people.
+      to public platforms used by tens of thousands of people.
     </p>
     <p class="mt-3 leading-relaxed text-ink-muted">
       Currently working remotely as ${currentRoles

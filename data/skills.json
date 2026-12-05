@@ -41,7 +41,7 @@
     "items": [
       { "name": "Docker", "image": "./images/skills/docker.svg" },
       { "name": "Google Cloud Platform", "image": "./images/skills/googlecloud.svg" },
-      { "name": "AWS S3", "image": "./images/skills/amazons3.svg" },
+      { "name": "AWS (EC2, S3)", "image": "./images/skills/amazonwebservices.svg" },
       { "name": "GitLab CI/CD", "image": "./images/skills/gitlab.svg" },
       { "name": "Linux", "image": "./images/skills/linux.svg" },
       { "name": "Nginx", "image": "./images/skills/nginx.svg" },

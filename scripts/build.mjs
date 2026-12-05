@@ -1,8 +1,12 @@
 // Renders index.html from the JSON files in /data.
 // Run `npm run build` after editing any data file, then commit index.html and assets/site.css.
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
 
 const SITE_URL = "https://ahsin90.github.io";
+// Cache-busting: the stylesheet URL changes whenever its content does, so browsers never use a stale copy.
+const cssFile = new URL("../assets/site.css", import.meta.url);
+const cssVersion = existsSync(cssFile) ? createHash("md5").update(readFileSync(cssFile)).digest("hex").slice(0, 8) : "dev";
 const read = (f) => JSON.parse(readFileSync(new URL(`../data/${f}`, import.meta.url), "utf8"));
 
 const skills = read("skills.json");
@@ -416,7 +420,7 @@ const html = `<!DOCTYPE html>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link href="./assets/site.css" rel="stylesheet" />
+  <link href="./assets/site.css?v=${cssVersion}" rel="stylesheet" />
   <link rel="preload" as="image" href="./images/me.webp" type="image/webp" />
 
   <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>

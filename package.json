@@ -5,7 +5,7 @@
   "scripts": {
     "build:html": "node scripts/build.mjs",
     "build:css": "tailwindcss -i src/input.css -o assets/site.css --minify",
-    "build": "npm run build:html && npm run build:css",
+    "build": "npm run build:css && npm run build:html",
     "dev": "npm run build:html && (node --watch-path=./data --watch-path=./scripts scripts/build.mjs & tailwindcss -i src/input.css -o assets/site.css --watch)"
   },
   "devDependencies": {

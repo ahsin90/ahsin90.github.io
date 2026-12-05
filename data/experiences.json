@@ -27,12 +27,12 @@
       "GitLab CI/CD"
     ],
     "duties": [
-      "Develop back-end services in a microservices architecture (Just2bfit platform for dsm-firmenich), exposing RESTful APIs",
-      "Build front-end applications and integrate them with the back-end",
-      "Integrate systems with third-party services",
+      "Developed back-end services in a microservices architecture (Just2bfit platform for dsm-firmenich), exposing RESTful APIs",
+      "Built front-end applications and integrated them with the back-end",
+      "Integrated systems with third-party services",
       "Set up Linux servers and Docker infrastructure",
       "Set up development pipelines with GitLab CI/CD",
-      "Harden back-end and front-end security (SQL injection prevention, CORS, CSP, etc.)"
+      "Hardened back-end and front-end security (SQL injection prevention, CORS, CSP, etc.)"
     ]
   },
   {
@@ -40,7 +40,7 @@
     "title": "Senior Front-End Engineer (Freelance)",
     "company": "AEM Enersol",
     "location": "Kuala Lumpur",
-    "periodStart": "2025",
+    "periodStart": "08/2025",
     "periodEnd": "Present",
     "jobType": "Remote",
     "stacks": [
@@ -74,7 +74,7 @@
     "company": "PT. Abinitio Inovasi Teknologi",
     "location": "Jakarta",
     "periodStart": "08/2021",
-    "periodEnd": "01/2022",
+    "periodEnd": "08/2022",
     "jobType": "Remote",
     "stacks": [
       "PHP",
